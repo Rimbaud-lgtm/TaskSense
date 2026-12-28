@@ -1,0 +1,46 @@
+name: Release
+# A tag such as v0.7.0 builds the app and publishes it with the notes in docs/releases.
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407 # v3
+        with:
+          packages: platform-tools
+          log-accepted-android-sdk-licenses: false
+      - name: Install locked SDK
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Check and build
+        run: |
+          chmod +x gradlew
+          python3 scripts/check_fixtures.py
+          ./gradlew --no-daemon --console=plain :core:test --tests '*EverydayReaderTest' --tests '*QuickAddTest' :app:assemblePreview
+      - name: Inspect the package
+        run: |
+          mkdir out; cp app/build/outputs/apk/preview/*.apk "out/TaskSense-$GITHUB_REF_NAME.apk"; cd out
+          tools=$ANDROID_HOME/build-tools/36.0.0
+          $tools/apksigner verify --print-certs *.apk | head -4
+          $tools/aapt dump badging *.apk > ../badging.txt
+          grep -E "^package|^application-label:|^sdkVersion|^targetSdk|^native-code" ../badging.txt
+          grep -q "versionName='${GITHUB_REF_NAME#v}" ../badging.txt
+          if grep -q "android.permission.INTERNET" ../badging.txt; then echo "unexpected network permission"; exit 1; fi
+          want=$(cut -c1-64 ../ml/followup/model.sha256)
+          [ "$(unzip -p *.apk assets/semantic/followup-int8.onnx | sha256sum | cut -c1-64)" = "$want" ] && echo "model inside: ok"
+          sha256sum *.apk | tee SHA256SUMS.txt
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" out/* --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --title "TaskSense $GITHUB_REF_NAME" --notes-file "docs/releases/$GITHUB_REF_NAME.md"

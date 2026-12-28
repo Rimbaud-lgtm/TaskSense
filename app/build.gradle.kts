@@ -12,7 +12,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = 14
-        versionName = "0.7.0-semantic-preview"
+        versionName = "0.7.0"
         ndk { abiFilters.add("arm64-v8a");if(providers.gradleProperty("tasksense.emulator").orNull=="true")abiFilters.add("x86_64") }
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         testInstrumentationRunnerArguments["notClass"]="ai.tasksense.app.Phase4UpgradeTest"
@@ -34,9 +34,9 @@ android {
         // Not debuggable, so scrolling feels like a real release. Installs next to the existing app with its own empty data.
         create("preview") {
             initWith(getByName("release"))
-            applicationIdSuffix=".preview";versionNameSuffix="-ui"
+            applicationIdSuffix=".preview";versionNameSuffix="-preview"
             signingConfig=signingConfigs.getByName("debug")
-            resValue("string","app_name","TaskSense新")
+            resValue("string","app_name","TaskSense")
         }
     }
     compileOptions {
