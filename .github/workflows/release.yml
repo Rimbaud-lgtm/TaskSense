@@ -1,8 +1,11 @@
 name: Release
-# A tag such as v0.7.0 builds the app and publishes it with the notes in docs/releases.
+# "Run workflow" builds the app and publishes it as versionName, with the notes in docs/releases.
+# A change to this file only rehearses: everything runs except the publishing step.
 on:
+  workflow_dispatch:
   push:
-    tags: ['v*']
+    branches: [main]
+    paths: ['.github/workflows/release.yml']
 permissions:
   contents: write
 jobs:
@@ -23,6 +26,11 @@ jobs:
           log-accepted-android-sdk-licenses: false
       - name: Install locked SDK
         run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Read the version
+        run: |
+          tag=v$(sed -n 's/.*versionName = "\(.*\)"/\1/p' app/build.gradle.kts)
+          test -f "docs/releases/$tag.md"
+          echo "TAG=$tag" >> "$GITHUB_ENV"
       - name: Check and build
         run: |
           chmod +x gradlew
@@ -30,17 +38,18 @@ jobs:
           ./gradlew --no-daemon --console=plain :core:test --tests '*EverydayReaderTest' --tests '*QuickAddTest' :app:assemblePreview
       - name: Inspect the package
         run: |
-          mkdir out; cp app/build/outputs/apk/preview/*.apk "out/TaskSense-$GITHUB_REF_NAME.apk"; cd out
+          mkdir out; cp app/build/outputs/apk/preview/*.apk "out/TaskSense-$TAG.apk"; cd out
           tools=$ANDROID_HOME/build-tools/36.0.0
           $tools/apksigner verify --print-certs *.apk | head -4
           $tools/aapt dump badging *.apk > ../badging.txt
           grep -E "^package|^application-label:|^sdkVersion|^targetSdk|^native-code" ../badging.txt
-          grep -q "versionName='${GITHUB_REF_NAME#v}" ../badging.txt
+          grep -q "versionName='${TAG#v}" ../badging.txt
           if grep -q "android.permission.INTERNET" ../badging.txt; then echo "unexpected network permission"; exit 1; fi
           want=$(cut -c1-64 ../ml/followup/model.sha256)
           [ "$(unzip -p *.apk assets/semantic/followup-int8.onnx | sha256sum | cut -c1-64)" = "$want" ] && echo "model inside: ok"
           sha256sum *.apk | tee SHA256SUMS.txt
       - name: Publish
+        if: github.event_name == 'workflow_dispatch' && github.ref_name == 'main'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" out/* --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease --title "TaskSense $GITHUB_REF_NAME" --notes-file "docs/releases/$GITHUB_REF_NAME.md"
+        run: gh release create "$TAG" out/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "TaskSense $TAG" --notes-file "docs/releases/$TAG.md"
