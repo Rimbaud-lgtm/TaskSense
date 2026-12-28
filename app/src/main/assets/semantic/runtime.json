@@ -1,0 +1,30 @@
+{
+  "sha256": "0268fc10a3ede4f627c09aabd9285b815c896bedc1f16f6de31d76492a277d31",
+  "labels": [
+    "CREATE_TASK",
+    "CREATE_MEETING",
+    "UPDATE_TIME",
+    "UPDATE_FIELDS",
+    "CANCEL",
+    "RESTORE",
+    "COMPLETE",
+    "CHAT",
+    "CONDITIONAL",
+    "QUESTION",
+    "UNKNOWN",
+    "PARCEL",
+    "ORDER"
+  ],
+  "bioLabels": [
+    "O",
+    "B-OBJECT",
+    "I-OBJECT",
+    "B-TIME",
+    "I-TIME",
+    "B-MATERIAL",
+    "I-MATERIAL"
+  ],
+  "version": "semantic-v1",
+  "independentHumanReview": false,
+  "defaultEnabled": false
+}

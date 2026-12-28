@@ -1,0 +1,14 @@
+{
+  "count": 60,
+  "development": 36,
+  "holdout": 24,
+  "independentHumanReview": false,
+  "realUserImages": 0,
+  "sdk": "com.google.mlkit:text-recognition-chinese:16.0.1",
+  "labelsSha256": "25366a4860267188812124472e4d279463b004177a572979827f972dc2974f7a",
+  "engine": {
+    "core/src/main/kotlin/ai/tasksense/core/imageimport/ImageEventExtractor.kt": "c5f87373a51196af338d77316fda2ad47800c7cb85996d1a4304c35edb1934ce",
+    "app/src/main/kotlin/ai/tasksense/app/imageimport/MlKitChineseOcrEngine.kt": "04094081381de166701227b1bc7ea9c6b84ee1c85bdb9307203b252839166bf1",
+    "app/src/main/kotlin/ai/tasksense/app/imageimport/ImageImportRepository.kt": "edc9b5c4ff0cb6768ff212694427eb4945d9cee232647f0b895a83cb323fe02d"
+  }
+}

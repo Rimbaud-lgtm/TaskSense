@@ -1,0 +1,82 @@
+name: Android build and unit checks
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**', 'README.md', 'THIRD_PARTY_NOTICES.md']
+  pull_request:
+    paths-ignore: ['docs/**', 'README.md', 'THIRD_PARTY_NOTICES.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407 # v3
+        with:
+          packages: platform-tools
+          log-accepted-android-sdk-licenses: false
+      - name: Install locked SDK
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Compile first, so mistakes show early
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon --console=plain -Ptasksense.verificationBuild=true :core:test --tests '*SkyModelTest' --tests '*DayTimelineTest' --tests '*ConflictsTest' --tests '*TimetableTest' --tests '*QuickAddTest' --tests '*IslandPlanTest' --tests '*ReminderTextTest' --tests '*EverydayReaderTest' :app:compileDebugKotlin :app:compileDebugAndroidTestKotlin
+      - name: Checks, builds and lint
+        run: |
+          chmod +x gradlew
+          python3 scripts/check_fixtures.py
+          (cd app/src/main/assets/semantic && echo "$(cut -c1-64 $GITHUB_WORKSPACE/ml/followup/model.sha256)  followup-int8.onnx" | sha256sum -c)
+          ./gradlew --no-daemon --console=plain -Ptasksense.verificationBuild=true :core:test --tests 'ai.tasksense.core.recognition.SemanticIncrementTest' :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest :app:lintDebug
+      - name: Preserve synthetic reports
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: android-synthetic-checks
+          retention-days: 7
+          if-no-files-found: warn
+          path: |
+            core/build/test-results/test/*.xml
+            app/build/reports/lint-results-debug.xml
+      - name: Side-by-side preview app
+        run: ./gradlew --no-daemon --console=plain :app:assemblePreview
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: preview-apk
+          retention-days: 7
+          path: app/build/outputs/apk/preview/*.apk
+  screens:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407 # v3
+        with:
+          packages: platform-tools
+          log-accepted-android-sdk-licenses: false
+      - name: Build, start an emulator, run the interface tests
+        run: bash scripts/ui-screens.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: screens
+          retention-days: 7
+          path: ui-screens

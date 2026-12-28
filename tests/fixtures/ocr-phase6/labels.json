@@ -1,0 +1,1135 @@
+[
+  {
+    "id": "OCR001",
+    "file": "OCR001.png",
+    "split": "development",
+    "scenario": "conference",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月10日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "0d08ad1aee62a29ab5f6bbd400767fa0b420b5ba8c0e0e816464e591491a66b0"
+  },
+  {
+    "id": "OCR002",
+    "file": "OCR002.png",
+    "split": "development",
+    "scenario": "conference",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月11日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "f38678de3035b305daee45407bfc766137c1a5b2ac450a490d041fb4f8d460fe"
+  },
+  {
+    "id": "OCR003",
+    "file": "OCR003.png",
+    "split": "development",
+    "scenario": "conference",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月12日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "b67c4cbd32cab1cdf14c83cb58d0b110b04eca3ca9ff1f75a0af7d6f93b0b1af"
+  },
+  {
+    "id": "OCR004",
+    "file": "OCR004.png",
+    "split": "holdout",
+    "scenario": "conference",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月13日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "21d3db9766213a3daea8ec072993a3902f3fb6e53950d3c42b7cf249f4f498ac"
+  },
+  {
+    "id": "OCR005",
+    "file": "OCR005.png",
+    "split": "holdout",
+    "scenario": "conference",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月14日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "997103d81fd28d93cae1e63c59f72e9aeed69f394e66f66981e4f10e212b32b9"
+  },
+  {
+    "id": "OCR006",
+    "file": "OCR006.png",
+    "split": "development",
+    "scenario": "task",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：提交科研报告\n截止：2027年3月10日 14:00\n地点：科研楼301\n材料：报告与签字页",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "8d29337f7a4c0ab47a2565a72f2f748de02b35db1693f06d8af83e33739f732a"
+  },
+  {
+    "id": "OCR007",
+    "file": "OCR007.png",
+    "split": "development",
+    "scenario": "task",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：提交科研报告\n截止：2027年3月11日 14:00\n地点：科研楼301\n材料：报告与签字页",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "6e22c7b31bc1384b472f46a4f157116a08eb416759cc2ff0178f071ec18e3862"
+  },
+  {
+    "id": "OCR008",
+    "file": "OCR008.png",
+    "split": "development",
+    "scenario": "task",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：提交科研报告\n截止：2027年3月12日 14:00\n地点：科研楼301\n材料：报告与签字页",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "2f7c0502aad84bc46b17d925656165084da27d14b7cbc8fac8770c015d575592"
+  },
+  {
+    "id": "OCR009",
+    "file": "OCR009.png",
+    "split": "holdout",
+    "scenario": "task",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：提交科研报告\n截止：2027年3月13日 14:00\n地点：科研楼301\n材料：报告与签字页",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "cbcb3211e7baa33cec048614dab80beb8d959a1b74b01f8476ca89833355ea81"
+  },
+  {
+    "id": "OCR010",
+    "file": "OCR010.png",
+    "split": "holdout",
+    "scenario": "task",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：提交科研报告\n截止：2027年3月14日 14:00\n地点：科研楼301\n材料：报告与签字页",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "19e0dbd93987fa715c2bbeba05e8c3f68703bb2967993c2f4ccd931e3b3b2aab"
+  },
+  {
+    "id": "OCR011",
+    "file": "OCR011.png",
+    "split": "development",
+    "scenario": "proposal",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：开题答辩通知\n时间：2027年3月10日 14:00-16:00\n地点：科研楼301\n材料：开题PPT\n要求：携带纸质报告",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "7b9376af8e0ffdc3c1b4408daaabc87f1475944c81508cbb55f36ac286dee287"
+  },
+  {
+    "id": "OCR012",
+    "file": "OCR012.png",
+    "split": "development",
+    "scenario": "proposal",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：开题答辩通知\n时间：2027年3月11日 14:00-16:00\n地点：科研楼301\n材料：开题PPT\n要求：携带纸质报告",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "49d53e8885a4e2e6c0259caf2dba1bb2d03930c5cd7ddf288be3ffcc50914805"
+  },
+  {
+    "id": "OCR013",
+    "file": "OCR013.png",
+    "split": "development",
+    "scenario": "proposal",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：开题答辩通知\n时间：2027年3月12日 14:00-16:00\n地点：科研楼301\n材料：开题PPT\n要求：携带纸质报告",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "e8744abf7c2be29b318671caa6d231e26daef714803e380cb0b318c2e3289323"
+  },
+  {
+    "id": "OCR014",
+    "file": "OCR014.png",
+    "split": "holdout",
+    "scenario": "proposal",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：开题答辩通知\n时间：2027年3月13日 14:00-16:00\n地点：科研楼301\n材料：开题PPT\n要求：携带纸质报告",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "aba680296326a3754d13cb3065d2bbac840a277c1bc260c3e9e8cb84523f39ff"
+  },
+  {
+    "id": "OCR015",
+    "file": "OCR015.png",
+    "split": "holdout",
+    "scenario": "proposal",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：开题答辩通知\n时间：2027年3月14日 14:00-16:00\n地点：科研楼301\n材料：开题PPT\n要求：携带纸质报告",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "4f88314d0ea84c75e16c638c7d09dd4c16fdc807fb544c565384450d2e49fe61"
+  },
+  {
+    "id": "OCR016",
+    "file": "OCR016.png",
+    "split": "development",
+    "scenario": "train",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：高铁出行\n日期：2027年3月10日 14:00\n车次：G1234\n出发站：杭州东\n到达站：南京南\n座席：二等座",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "G1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "3fd4a8d7a159f4f2787bb3ee95974085d24953211276724698bd5fd40f130269"
+  },
+  {
+    "id": "OCR017",
+    "file": "OCR017.png",
+    "split": "development",
+    "scenario": "train",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：高铁出行\n日期：2027年3月11日 14:00\n车次：G1234\n出发站：杭州东\n到达站：南京南\n座席：二等座",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "G1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "84f4bbd81025694e72bf5aeb60975d14bf4456cb1edbf6375d7681181c93080f"
+  },
+  {
+    "id": "OCR018",
+    "file": "OCR018.png",
+    "split": "development",
+    "scenario": "train",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：高铁出行\n日期：2027年3月12日 14:00\n车次：G1234\n出发站：杭州东\n到达站：南京南\n座席：二等座",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "G1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "66b06881a248ddaca882f973bd1a446f20189a3b37a3873f33773ce0ed131d40"
+  },
+  {
+    "id": "OCR019",
+    "file": "OCR019.png",
+    "split": "holdout",
+    "scenario": "train",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：高铁出行\n日期：2027年3月13日 14:00\n车次：G1234\n出发站：杭州东\n到达站：南京南\n座席：二等座",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "G1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "c0cdf23d4e7fd922699c1e8fd63a9f8677fe0dd92466541e1737e02a78f74807"
+  },
+  {
+    "id": "OCR020",
+    "file": "OCR020.png",
+    "split": "holdout",
+    "scenario": "train",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：高铁出行\n日期：2027年3月14日 14:00\n车次：G1234\n出发站：杭州东\n到达站：南京南\n座席：二等座",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "G1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "2ad5606cde055d380d7743722c6ee7f836d2f52d320bf39ddfdd0c60da1a33ef"
+  },
+  {
+    "id": "OCR021",
+    "file": "OCR021.png",
+    "split": "development",
+    "scenario": "flight",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：国内航班\n出发：2027年3月10日 14:00\n航班：CA1234\n出发地：北京\n目的地：上海\n航站楼：T2",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "CA1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "4811e3fb53f91dbeb280639b6a78ca5506c4c32414f4c6a5dcb208253edec2bd"
+  },
+  {
+    "id": "OCR022",
+    "file": "OCR022.png",
+    "split": "development",
+    "scenario": "flight",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：国内航班\n出发：2027年3月11日 14:00\n航班：CA1234\n出发地：北京\n目的地：上海\n航站楼：T2",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "CA1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "aba30e9ca929ac121a438f03525882f92a25ce65c2f552bd5c44875c83544e9f"
+  },
+  {
+    "id": "OCR023",
+    "file": "OCR023.png",
+    "split": "development",
+    "scenario": "flight",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：国内航班\n出发：2027年3月12日 14:00\n航班：CA1234\n出发地：北京\n目的地：上海\n航站楼：T2",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "CA1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "64a5b63fc118d208c60bb822c4d4cc907c501db365195e7dfecb7c09575ac949"
+  },
+  {
+    "id": "OCR024",
+    "file": "OCR024.png",
+    "split": "holdout",
+    "scenario": "flight",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：国内航班\n出发：2027年3月13日 14:00\n航班：CA1234\n出发地：北京\n目的地：上海\n航站楼：T2",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "CA1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "a907356ef4e6a3d9547ba3c065326667484783aba659eeed98351a070e24d0b7"
+  },
+  {
+    "id": "OCR025",
+    "file": "OCR025.png",
+    "split": "holdout",
+    "scenario": "flight",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：国内航班\n出发：2027年3月14日 14:00\n航班：CA1234\n出发地：北京\n目的地：上海\n航站楼：T2",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "",
+        "transportNumber": "CA1234"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "c195d26479c070cc0edb731f3e8611bfaeed198858e62085e5ba538a99a2757d"
+  },
+  {
+    "id": "OCR026",
+    "file": "OCR026.png",
+    "split": "development",
+    "scenario": "itinerary",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：跨日行程\n出发：2027年3月10日 23:00\n抵达：2027年3月11日 07:30\n车次：D5678\n出发站：杭州东\n到达站：北京南",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "23:00",
+        "location": "",
+        "transportNumber": "D5678"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "9f3390a5b249e74ef8fef1437802bf6293a02024ea244c644684248fb1782c23"
+  },
+  {
+    "id": "OCR027",
+    "file": "OCR027.png",
+    "split": "development",
+    "scenario": "itinerary",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：跨日行程\n出发：2027年3月11日 23:00\n抵达：2027年3月12日 07:30\n车次：D5678\n出发站：杭州东\n到达站：北京南",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "23:00",
+        "location": "",
+        "transportNumber": "D5678"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "fff0b8cc9584018a53708ae35ed62e9b44afaae114b42cb3514764984cddeb91"
+  },
+  {
+    "id": "OCR028",
+    "file": "OCR028.png",
+    "split": "development",
+    "scenario": "itinerary",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：跨日行程\n出发：2027年3月12日 23:00\n抵达：2027年3月13日 07:30\n车次：D5678\n出发站：杭州东\n到达站：北京南",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "23:00",
+        "location": "",
+        "transportNumber": "D5678"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "22657b919386aea6d2d206e1c2435d735cddfde7fc74fab00a858515c4c03827"
+  },
+  {
+    "id": "OCR029",
+    "file": "OCR029.png",
+    "split": "holdout",
+    "scenario": "itinerary",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：跨日行程\n出发：2027年3月13日 23:00\n抵达：2027年3月14日 07:30\n车次：D5678\n出发站：杭州东\n到达站：北京南",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "23:00",
+        "location": "",
+        "transportNumber": "D5678"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "92fc956bdb38978b5e50adbe246eb96adaac880ece17c898b55008fe6b3e3ae7"
+  },
+  {
+    "id": "OCR030",
+    "file": "OCR030.png",
+    "split": "holdout",
+    "scenario": "itinerary",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：跨日行程\n出发：2027年3月14日 23:00\n抵达：2027年3月15日 07:30\n车次：D5678\n出发站：杭州东\n到达站：北京南",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "23:00",
+        "location": "",
+        "transportNumber": "D5678"
+      }
+    ],
+    "expectedError": false,
+    "sha256": "b621ae6f7f649e67e391317f2298c4ece24887276f5058dc4a8d31ab98110e8e"
+  },
+  {
+    "id": "OCR031",
+    "file": "OCR031.png",
+    "split": "development",
+    "scenario": "course_list",
+    "source": "author_generated_public_synthetic",
+    "text": "课程1：材料科学\n日期：2027年3月10日 09:00\n地点：教学楼201\n课程2：科研写作\n日期：2027年3月11日 14:00\n地点：教学楼302",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "09:00",
+        "location": "教学楼201",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "教学楼302",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "9e32e167d08b63011e1f52f5b2b2cb8ffb8877453043f1ae58475a4bcc7f2efb"
+  },
+  {
+    "id": "OCR032",
+    "file": "OCR032.png",
+    "split": "development",
+    "scenario": "course_list",
+    "source": "author_generated_public_synthetic",
+    "text": "课程1：材料科学\n日期：2027年3月11日 09:00\n地点：教学楼201\n课程2：科研写作\n日期：2027年3月12日 14:00\n地点：教学楼302",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "09:00",
+        "location": "教学楼201",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "教学楼302",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "d650fa53e5dce0d779d5a441c44d35b61f4430cd8d90ec5f6ef97fa0e103399f"
+  },
+  {
+    "id": "OCR033",
+    "file": "OCR033.png",
+    "split": "development",
+    "scenario": "course_list",
+    "source": "author_generated_public_synthetic",
+    "text": "课程1：材料科学\n日期：2027年3月12日 09:00\n地点：教学楼201\n课程2：科研写作\n日期：2027年3月13日 14:00\n地点：教学楼302",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "09:00",
+        "location": "教学楼201",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "教学楼302",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "ce340b189ae3e9bb80e81a52d9930d90dbeec148b0af1fd2481fd7d0bb6245fb"
+  },
+  {
+    "id": "OCR034",
+    "file": "OCR034.png",
+    "split": "holdout",
+    "scenario": "course_list",
+    "source": "author_generated_public_synthetic",
+    "text": "课程1：材料科学\n日期：2027年3月13日 09:00\n地点：教学楼201\n课程2：科研写作\n日期：2027年3月14日 14:00\n地点：教学楼302",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "09:00",
+        "location": "教学楼201",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "教学楼302",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "775fca38dc568704d5cdfc33647909acaf1ad85e969be5f92bdf031baae395f5"
+  },
+  {
+    "id": "OCR035",
+    "file": "OCR035.png",
+    "split": "holdout",
+    "scenario": "course_list",
+    "source": "author_generated_public_synthetic",
+    "text": "课程1：材料科学\n日期：2027年3月14日 09:00\n地点：教学楼201\n课程2：科研写作\n日期：2027年3月15日 14:00\n地点：教学楼302",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "09:00",
+        "location": "教学楼201",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-15",
+        "time": "14:00",
+        "location": "教学楼302",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "b70aebbcc2e93e86af9718f1f8964a33ac06e1b44b472d4c379d930d2d4d3772"
+  },
+  {
+    "id": "OCR036",
+    "file": "OCR036.png",
+    "split": "development",
+    "scenario": "blur",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月10日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "9ee11d01cbe863181d317ef110f77de36012cc50718f2f00c9b7484f8015272f"
+  },
+  {
+    "id": "OCR037",
+    "file": "OCR037.png",
+    "split": "development",
+    "scenario": "blur",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月11日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "8535156abc67850ac2d877cb58ee8c733e46ab8d43fb5b78531fccdfd72f5857"
+  },
+  {
+    "id": "OCR038",
+    "file": "OCR038.png",
+    "split": "development",
+    "scenario": "blur",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月12日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "21071ae3223fd694228bd72b87998ecf81df940f1bf8fbf02a99dea7c2d21b9d"
+  },
+  {
+    "id": "OCR039",
+    "file": "OCR039.png",
+    "split": "holdout",
+    "scenario": "blur",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月13日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "9d9a3b47bbec17b320a9fe5180384759aad54e82b27572099866c77e9fe25bcc"
+  },
+  {
+    "id": "OCR040",
+    "file": "OCR040.png",
+    "split": "holdout",
+    "scenario": "blur",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月14日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "2cc535f11015a43115d37e861d424f511d28e8acf0059dd0d8c14e2686ffbae8"
+  },
+  {
+    "id": "OCR041",
+    "file": "OCR041.png",
+    "split": "development",
+    "scenario": "tilt",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月10日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "675e2cf215b837dfdb0a6f8b511818ef48f912d64bd4c734e97a7257c53c4b34"
+  },
+  {
+    "id": "OCR042",
+    "file": "OCR042.png",
+    "split": "development",
+    "scenario": "tilt",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月11日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "428ede8e4c0282c2e831397a082ecc7c6166776335c0736bab1934d2c537a2cf"
+  },
+  {
+    "id": "OCR043",
+    "file": "OCR043.png",
+    "split": "development",
+    "scenario": "tilt",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月12日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "ba19153bd0fa72194dcca7c1ce2a2fbdfe94cbb151fb7a47ae878a3663f087e7"
+  },
+  {
+    "id": "OCR044",
+    "file": "OCR044.png",
+    "split": "holdout",
+    "scenario": "tilt",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月13日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "a1f795ec8eacae1f367422a501e1e6d5c39ddb2c847da9f64dc057f49667de55"
+  },
+  {
+    "id": "OCR045",
+    "file": "OCR045.png",
+    "split": "holdout",
+    "scenario": "tilt",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月14日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "cdd3b6036f50247f4355e17a886094ef361e2e1a7dc5db184ab40894b1dbd7db"
+  },
+  {
+    "id": "OCR046",
+    "file": "OCR046.png",
+    "split": "development",
+    "scenario": "unknown_time",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：组会通知\n明天下午14:00\n地点：科研楼301\n材料：PPT",
+    "events": [
+      {
+        "date": "",
+        "time": "",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "0eb9f49442253157df7239d2386a67412c60f814eefbc5c9350aaaf1c803e3f7"
+  },
+  {
+    "id": "OCR047",
+    "file": "OCR047.png",
+    "split": "development",
+    "scenario": "unknown_time",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：组会通知\n3月18日14:00\n地点：科研楼301\n材料：PPT",
+    "events": [
+      {
+        "date": "",
+        "time": "",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "e86e635131436aeb87a2d1a972283c4ad8e24569c90240167ca1a2bd0d493629"
+  },
+  {
+    "id": "OCR048",
+    "file": "OCR048.png",
+    "split": "development",
+    "scenario": "unknown_time",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：组会通知\n下周三14:00\n地点：科研楼301\n材料：PPT",
+    "events": [
+      {
+        "date": "",
+        "time": "",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "46c1353aa5c6093960f3a279ebd741793bf532494df45e8560a5a45db0b4479a"
+  },
+  {
+    "id": "OCR049",
+    "file": "OCR049.png",
+    "split": "holdout",
+    "scenario": "unknown_time",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：组会通知\n时间另行通知\n地点：科研楼301\n材料：PPT",
+    "events": [
+      {
+        "date": "",
+        "time": "",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "e11f8535a280fd840e4e44f1b875e769ebf942a56297fa26f5525955123a1ec5"
+  },
+  {
+    "id": "OCR050",
+    "file": "OCR050.png",
+    "split": "holdout",
+    "scenario": "unknown_time",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：组会通知\n周二第3节\n地点：科研楼301\n材料：PPT",
+    "events": [
+      {
+        "date": "",
+        "time": "",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "68c1d989b2a910e31d149d48fe3a3164f7862e19e41aff42736d821998bd8ecf"
+  },
+  {
+    "id": "OCR051",
+    "file": "OCR051.png",
+    "split": "development",
+    "scenario": "multiple_owners",
+    "source": "author_generated_public_synthetic",
+    "text": "事项1：甲同学开题\n日期：2027年3月10日 14:00\n地点：科研楼301\n事项2：乙同学科研会议\n日期：2027年3月11日 09:00\n地点：实验楼202\n备注：需核对本人事项",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-11",
+        "time": "09:00",
+        "location": "实验楼202",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "60f5e906326e78f0ae1b1afb8bbd111e77b23ffc7ccf8cd281507c67aabbce6f"
+  },
+  {
+    "id": "OCR052",
+    "file": "OCR052.png",
+    "split": "development",
+    "scenario": "multiple_owners",
+    "source": "author_generated_public_synthetic",
+    "text": "事项1：甲同学开题\n日期：2027年3月11日 14:00\n地点：科研楼301\n事项2：乙同学科研会议\n日期：2027年3月12日 09:00\n地点：实验楼202\n备注：需核对本人事项",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-12",
+        "time": "09:00",
+        "location": "实验楼202",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "163b65258a7642d1cee706c40cf6a5f6115ca78c27333f0a7044e44c5b697a83"
+  },
+  {
+    "id": "OCR053",
+    "file": "OCR053.png",
+    "split": "development",
+    "scenario": "multiple_owners",
+    "source": "author_generated_public_synthetic",
+    "text": "事项1：甲同学开题\n日期：2027年3月12日 14:00\n地点：科研楼301\n事项2：乙同学科研会议\n日期：2027年3月13日 09:00\n地点：实验楼202\n备注：需核对本人事项",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-13",
+        "time": "09:00",
+        "location": "实验楼202",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "b08c491229865ae4f06d54d5984d8a3786eaec365f33a6090053248d8aaf0af8"
+  },
+  {
+    "id": "OCR054",
+    "file": "OCR054.png",
+    "split": "holdout",
+    "scenario": "multiple_owners",
+    "source": "author_generated_public_synthetic",
+    "text": "事项1：甲同学开题\n日期：2027年3月13日 14:00\n地点：科研楼301\n事项2：乙同学科研会议\n日期：2027年3月14日 09:00\n地点：实验楼202\n备注：需核对本人事项",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-14",
+        "time": "09:00",
+        "location": "实验楼202",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "989b72dab0d11eb3cfbf7ee9740a97051d6dda963a0b1d1fbbe51330ff6d5255"
+  },
+  {
+    "id": "OCR055",
+    "file": "OCR055.png",
+    "split": "holdout",
+    "scenario": "multiple_owners",
+    "source": "author_generated_public_synthetic",
+    "text": "事项1：甲同学开题\n日期：2027年3月14日 14:00\n地点：科研楼301\n事项2：乙同学科研会议\n日期：2027年3月15日 09:00\n地点：实验楼202\n备注：需核对本人事项",
+    "events": [
+      {
+        "date": "2027-03-14",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      },
+      {
+        "date": "2027-03-15",
+        "time": "09:00",
+        "location": "实验楼202",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "55eb14175ba38614fed4aee5fd1aa113f4767bba28a846b1ce3b835f4110eb3d"
+  },
+  {
+    "id": "OCR056",
+    "file": "OCR056.png",
+    "split": "development",
+    "scenario": "complex_layout",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月10日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-10",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "730b361fa6c998cd1169d362d8298e59e60650e6320636e51b18562414fa3a81"
+  },
+  {
+    "id": "OCR057",
+    "file": "OCR057.png",
+    "split": "development",
+    "scenario": "complex_layout",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月11日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-11",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "00794777cb04563168a0276ab06f897a346a307fccae5dab510839832ab1b26e"
+  },
+  {
+    "id": "OCR058",
+    "file": "OCR058.png",
+    "split": "development",
+    "scenario": "complex_layout",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月12日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-12",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "eb371a21b1fcf4fe4c5ab7aa56edd800f5bc7f86769f031f6c509e4adb33833b"
+  },
+  {
+    "id": "OCR059",
+    "file": "OCR059.png",
+    "split": "holdout",
+    "scenario": "complex_layout",
+    "source": "author_generated_public_synthetic",
+    "text": "标题：科研会议\n日期：2027年3月13日 14:00-15:00\n地点：科研楼301\n材料：开题PPT\n备注：公开合成测试",
+    "events": [
+      {
+        "date": "2027-03-13",
+        "time": "14:00",
+        "location": "科研楼301",
+        "transportNumber": ""
+      }
+    ],
+    "expectedError": false,
+    "sha256": "30a33dfbfe7997f3b06861bf5c5555c37bf3d782da631d03e83e5191919d1bcb"
+  },
+  {
+    "id": "OCR060",
+    "file": "OCR060.png",
+    "split": "holdout",
+    "scenario": "complex_layout",
+    "source": "author_generated_public_synthetic",
+    "text": "公开合成超大图",
+    "events": [],
+    "expectedError": true,
+    "sha256": "520f58ce07c8e9b412eeaa53a1cf085b7060025931599cb4aef4abe0a6683fea"
+  }
+]

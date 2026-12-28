@@ -1,0 +1,35 @@
+{
+  "run": "RUN-2026-10-09-002",
+  "frozen_date": "2026-10-09",
+  "baseline_commit": "11b873b1aace923ed135a2d34aaba809b880e8f6",
+  "protocol": "Improvements completed before this one-time freeze. First evaluation retained; no tuning/relabeling afterward. Individually fictional texts and labels by Codex, not independent human annotations. No extractor imported to generate labels.",
+  "provenance": "CODEX_AUTHORED_NEW_HOLDOUT_NO_INDEPENDENT_HUMAN_REVIEW",
+  "independent_human_review": false,
+  "real_user_rows": 0,
+  "files": {
+    "recognition.jsonl": {
+      "rows": 140,
+      "sha256": "406d098172f7c4e789bd0f6bc35edc9022a810e503d58d37795cd6e946a581e4"
+    }
+  },
+  "class_counts": {
+    "TASK": 30,
+    "CHAT": 24,
+    "UNKNOWN": 20,
+    "MEETING": 18,
+    "PARCEL": 14,
+    "ORDER": 8,
+    "UPDATE": 16,
+    "CANCEL": 10
+  },
+  "explicit_time_rows": 46,
+  "engine_lf_sha256": {
+    "core/src/main/kotlin/ai/tasksense/core/PrivacyGuard.kt": "a31295341a742ede6d64a996efdefe88b35186bbd56dd00d991faee98a6f04ae",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/ChineseTimeParser.kt": "3ea597e7da2ccdba0e3a3b986e3dd6dbf678b87ca0410364447f6a94b5b74f92",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/RecognitionModels.kt": "3428beb16d36d71af4baf13f667a26f1360ceb31b588c1c9c9ec921b63c366b7",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/RuleBasedExtractor.kt": "adf3dba9931dba6eb1d1f8bf01adc147d40bf2adf7ded288a52535f8df2c504a",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/StructuredSemanticAdapter.kt": "6ca8cf63616fe99fe2f13f82a3c0a88de88acaad4b899c3c6a0347b02ef5fd9a"
+  },
+  "semantic_model": "NOT_EXECUTED_NO_DEPLOYED_RUNTIME_OR_WEIGHTS",
+  "label_definition": "Single reviewable event classification; UPDATE includes completion. CHAT definite question/casual; UNKNOWN insufficient/history/privacy/injection. Instant only explicit civil date plus clock using original anchor, alternatives/ranges/vague times null."
+}

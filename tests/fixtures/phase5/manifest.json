@@ -1,0 +1,35 @@
+{
+  "run": "RUN-2026-10-10-001",
+  "provenance": "ASSISTANT_AUTHORED_CONSTRUCTED_DIAGNOSTIC_NO_INDEPENDENT_HUMAN_REVIEW",
+  "independent_human_review": false,
+  "real_user_rows": 0,
+  "rows": 185,
+  "class_counts": {
+    "TASK": 60,
+    "CHAT": 40,
+    "UNKNOWN": 20,
+    "MEETING": 20,
+    "PARCEL": 15,
+    "ORDER": 10,
+    "UPDATE": 10,
+    "CANCEL": 10
+  },
+  "sha256": "1da43734803b1cc7c3963760f66a8536180593b7dde186d7a1e98f245d4fe5c0",
+  "engine_lf_sha256": {
+    "core/src/main/kotlin/ai/tasksense/core/recognition/RuleBasedExtractor.kt": "34b8fa6dc1838719ab367132b71b036c36297b321ef648cafc6f122f23647bea",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/ChineseTimeParser.kt": "524b28ba44bd70f347698b6e985fcfeed2da7a65bf345317915d4a65c2681047",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/RecognitionModels.kt": "3428beb16d36d71af4baf13f667a26f1360ceb31b588c1c9c9ec921b63c366b7",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/AutoCreatePolicy.kt": "c42f8531ffe73e85b00607db0a589b7da432513ba0176b65e76fd2fb37eed170",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/StructuredSemanticAdapter.kt": "6ca8cf63616fe99fe2f13f82a3c0a88de88acaad4b899c3c6a0347b02ef5fd9a",
+    "core/src/main/kotlin/ai/tasksense/core/PrivacyGuard.kt": "a31295341a742ede6d64a996efdefe88b35186bbd56dd00d991faee98a6f04ae"
+  },
+  "thresholds": {
+    "accuracy": 0.95,
+    "task_recall": 0.9,
+    "task_precision": 0.95,
+    "explicit_time": 0.95,
+    "auto_precision": 0.99
+  },
+  "admission": "NOT_VALIDATED; independent 400+ human-reviewed samples unavailable; real channel stays closed",
+  "protocol": "Static individually fictional text/labels; no extractor invoked in authorship. Frozen before first run; no tuning on this set afterward."
+}

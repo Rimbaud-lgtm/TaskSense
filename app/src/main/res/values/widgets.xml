@@ -1,0 +1,5 @@
+<resources>
+    <string name="widget_next">下一件事</string>
+    <string name="widget_today">今天的安排</string>
+    <string name="widget_quick">一句话添加</string>
+</resources>

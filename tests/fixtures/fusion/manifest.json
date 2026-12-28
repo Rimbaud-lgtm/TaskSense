@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "created_before_engine": true,
+  "seed": 8541361529672539839,
+  "method": "Structured synthetic scenarios, separate source/identity/topic instances; acceptance not inspected until engine freeze. Generator authored by same engineer, not an independent natural-world dataset.",
+  "files": {
+    "acceptance.jsonl": {
+      "samples": 56,
+      "sha256": "922ce5f021a466126bf4956f9db68aa899acdebf1ce64121f0fac3513acb24e6"
+    },
+    "development.jsonl": {
+      "samples": 84,
+      "sha256": "bb02c9ef38b19f03bf880cb14a1a801f2202767465709663b1ea34b38a834138"
+    }
+  }
+}

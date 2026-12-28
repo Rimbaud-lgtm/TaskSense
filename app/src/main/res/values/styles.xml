@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.TaskSense" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#126D61</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="Theme.TaskSense.Sheet" parent="Theme.TaskSense">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.InputMethod</item>
+    </style>
+</resources>

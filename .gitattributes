@@ -1,0 +1,18 @@
+* text=auto eol=lf
+*.md text eol=lf whitespace=-blank-at-eol
+*.kt text eol=lf
+*.kts text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.apk -text
+*.jar -text
+tests/fixtures/phase4/*.jsonl text eol=lf
+tests/fixtures/phase4/*.json text eol=lf
+tests/fixtures/phase45/*.jsonl text eol=lf
+tests/fixtures/phase45/*.json text eol=lf
+# Preserve the exact bytes frozen before the Phase 6 first device OCR evaluation.
+tests/fixtures/ocr-phase6/labels.json -text whitespace=cr-at-eol
+# Preserve upstream license bytes, including their original whitespace.
+ml/licenses/* -text whitespace=-blank-at-eol
+# Keep frozen experiment runner/data/report bytes identical after Git checkout.
+ml/experiments/public-transfer/** -text whitespace=cr-at-eol,-blank-at-eol

@@ -1,0 +1,40 @@
+{
+  "run": "RUN-2026-10-09-001",
+  "frozen_date": "2026-10-09",
+  "baseline_commit": "515fa7e832f9d102a12dcd615a5527450fb837cd",
+  "evaluated": false,
+  "files": {
+    "recognition.jsonl": {
+      "rows": 120,
+      "sha256": "05ccc380a0ccc2971c0a82f9837da9962372c8fc9e15a75f9da2c7a34a391d23"
+    },
+    "fusion.jsonl": {
+      "rows": 32,
+      "sha256": "831d09c4e0826df11606af234c11c54ee8606d690b5fc5872b92f07762d100de"
+    }
+  },
+  "engine_lf_sha256": {
+    "core/src/main/kotlin/ai/tasksense/core/PrivacyGuard.kt": "a31295341a742ede6d64a996efdefe88b35186bbd56dd00d991faee98a6f04ae",
+    "core/src/main/kotlin/ai/tasksense/core/fusion/CandidateSimilarity.kt": "5a5a9f10124af79d398e175641c53df89d80c53bcd8b6800edf8aca131372d9a",
+    "core/src/main/kotlin/ai/tasksense/core/fusion/EntityProjector.kt": "82e7eb82bb1272c4752a10090bcfc90cb22d0cabfca2aa7cb4f6f59d88426252",
+    "core/src/main/kotlin/ai/tasksense/core/fusion/FusionEngine.kt": "b7280aba9e18fe4fa726543ca1abfd3cd1212f25424f9a59d7fba9460207d05f",
+    "core/src/main/kotlin/ai/tasksense/core/fusion/FusionModels.kt": "38ad32e3cb717ea3c9554964a275d837c548cb71584ddd10eb1efbe22320bcb5",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/ChineseTimeParser.kt": "dcb7aff3c82db24aea8d4ae1843376e2dbc5cd2d2759a5eae8fc1b36d85e1c75",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/RecognitionModels.kt": "ce9731a048b243f66636926f5b5074ce25c7f6573b25649f10cc5f05933e45bf",
+    "core/src/main/kotlin/ai/tasksense/core/recognition/RuleBasedExtractor.kt": "c6b373068b647a20a5ca42bbb674daa0a9aa760971ee0e79545510827f5e010b"
+  },
+  "class_counts": {
+    "TASK": 20,
+    "CHAT": 20,
+    "UNKNOWN": 16,
+    "MEETING": 16,
+    "PARCEL": 16,
+    "ORDER": 12,
+    "UPDATE": 12,
+    "CANCEL": 8
+  },
+  "protocol": "Texts/gold individually authored by Codex engineering assistant, not the extractor; fictional novel phrasing, no independent human review. Never used for rule development. Freeze before first evaluation; no tuning/relabeling after it.",
+  "label_definition": "TASK/MEETING/PARCEL/ORDER are reviewable candidates; UPDATE includes explicit completion; CANCEL is an actionable cancellation candidate. CHAT is definite casual/question/joke. UNKNOWN is insufficient/context/history/privacy/unavailable/untrusted input. Time is event/deadline/business instant only when explicit relative to original anchor; otherwise null.",
+  "real_user_rows": 0,
+  "semantic_model": "NOT_EXECUTED_NO_DEPLOYED_AUTHORIZED_MODEL"
+}
