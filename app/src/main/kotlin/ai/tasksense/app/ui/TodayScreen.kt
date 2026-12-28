@@ -154,7 +154,7 @@ private fun startText(item:DayItem,today:LocalDate)=item.start!!.let{if(it.toLoc
     val ready=host.permissions.notificationAccess&&settings.effectivePolicy.enabled&&settings.localTextConsent
     SoftCard(Modifier.padding(top=8.dp),PaddingValues(18.dp)) {
         Text(if(ready)"今天空着"else "让它自己帮你找安排",fontSize=17.sp,fontWeight=FontWeight.Bold)
-        Text(if(ready)"通知里出现新的安排时，会先放到“待确认”，你点头了才加进来。"else "允许读取通知后，聊天、邮件和快递里的安排会自动找出来，先给你确认。只在这台手机上处理。",
+        Text(if(ready)"通知里出现新的安排时，会自动找出来告诉你。"else "允许读取通知后，聊天、邮件和快递里的安排会自动找出来，加错了可以撤销。只在这台手机上处理。",
             fontSize=15.sp,lineHeight=23.sp,color=sky.card.soft,modifier=Modifier.padding(top=6.dp))
         Row(Modifier.padding(top=14.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)) {
             if(!ready&&settings.loaded)PrimaryButton("去开启",{home.nav.openPage(HomeNav.CAPTURE)},Modifier.testTag("today-setup"))
